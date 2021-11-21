@@ -52,14 +52,10 @@ MallocWorld
    │  ├─ bag.c
    │  ├─ bag.h
    │  └─ tests
-   │     ├─ test_bag.c
-   │     └─ test_bag.h
    ├─ chest
    │  ├─ chest.c
    │  ├─ chest.h
    │  └─ tests
-   │     ├─ testChest.c
-   │     └─ testChest.h
    ├─ cli
    │  ├─ cli.c
    │  └─ cli.h
@@ -67,8 +63,6 @@ MallocWorld
    │  ├─ collect_resources.c
    │  ├─ collect_resources.h
    │  └─ tests
-   │     ├─ test_collect_resources.c
-   │     └─ test_collect_resources.h
    ├─ config
    │  ├─ config.c
    │  └─ config.h
@@ -76,8 +70,6 @@ MallocWorld
    │  ├─ craft.c
    │  ├─ craft.h
    │  └─ tests
-   │     ├─ test_craft.c
-   │     └─ test_craft.h
    ├─ gui
    ├─ item
    │  ├─ craft_resource
@@ -92,8 +84,6 @@ MallocWorld
    │  ├─ item_type.h
    │  ├─ material.h
    │  ├─ tests
-   │  │  ├─ test_item.c
-   │  │  └─ test_item.h
    │  ├─ tool
    │  │  ├─ tool.c
    │  │  ├─ tool.h
@@ -109,14 +99,10 @@ MallocWorld
    │  ├─ map.c
    │  ├─ map.h
    │  └─ test
-   │     ├─ testMap.c
-   │     └─ testMap.h
    ├─ monster
    │  ├─ monster.c
    │  ├─ monster.h
    │  └─ test_monster
-   │     ├─ test_monster.c
-   │     └─ test_monster.h
    ├─ movement
    │  ├─ direction.h
    │  ├─ location.c
@@ -124,8 +110,6 @@ MallocWorld
    │  ├─ movement.c
    │  ├─ movement.h
    │  └─ tests
-   │     ├─ test_movement.c
-   │     └─ test_movement.h
    ├─ npc
    │  ├─ npc.c
    │  ├─ npc.h
@@ -139,8 +123,6 @@ MallocWorld
    │  ├─ player.c
    │  ├─ player.h
    │  └─ tests
-   │     ├─ test_player.c
-   │     └─ test_player.h
    ├─ random
    │  ├─ random.c
    │  └─ random.h
@@ -148,8 +130,6 @@ MallocWorld
    │  ├─ resources_reappearance.c
    │  ├─ resources_reappearance.h
    │  └─ tests
-   │     ├─ test_resouces_reappearance.c
-   │     └─ test_resouces_reappearance.h
    ├─ save
    │  ├─ save.c
    │  └─ save.h
@@ -161,8 +141,6 @@ MallocWorld
    │  └─ test.h
    ├─ turn_based
    │  ├─ tests
-   │  │  ├─ test_turn_based.c
-   │  │  └─ test_turn_based.h
    │  ├─ turn_based.c
    │  └─ turn_based.h
    └─ zone
