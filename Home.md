@@ -155,7 +155,7 @@ MallocWorld
 **OMNES Theo**
 - <https://github.com/NightTheo>
 
-**KONTCHOU OSIRI**
+**KONTCHOU OSIRSI**
 - <https://github.com/osiris1004>
 
 **GASSAMA Kadijetou**
