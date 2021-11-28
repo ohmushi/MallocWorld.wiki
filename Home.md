@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://repository-images.githubusercontent.com/415031907/f619f41c-b6e9-4922-a1f7-4893cd19ee60" alt="Logo" width=72 height=72>
+    <img src="https://repository-images.githubusercontent.com/415031907/f619f41c-b6e9-4922-a1f7-4893cd19ee60" alt="Logo" width=178 height=100>
 
   <h3 align="center">MallocWorld</h3>
 
