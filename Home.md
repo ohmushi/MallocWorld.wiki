@@ -4,7 +4,7 @@
   <h3 align="center">MallocWorld</h3>
 
   <p align="center">
-    Mini jeu en C
+    Mini jeu C
     <br>
   </p>
 </p>
